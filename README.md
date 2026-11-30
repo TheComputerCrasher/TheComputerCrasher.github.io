@@ -39,8 +39,9 @@ Spoiler-free for episode 9, with optional episode 9 additions at the very end. [
 
 # Shoutouts
 * Shoutout to my brother [:judoanimates](https://youtu.be/E6M1RSF_BKo). He makes cool art, check him out!
-* Shoutout to all my online friends who used to be on [:Scratch](https://en.m.wikipedia.org/wiki/Scratch_(programming_language)) before they left for various reasons. a
-* Shoutout to all the people who made profile pictures for me: [judoanimates](https://www.youtube.com/@judoanimates), [Sage/sparkzicat](https://scratch.mit.edu/users/SteichFam), Piper_Mccloud, and [1238-Bit](https://youtube.com/@1238bit).
+* Shoutout to all my online friends who used to be on [:Scratch](https://en.m.wikipedia.org/wiki/Scratch_(programming_language)) before they left for various reasons.
+* Shoutout to all the people in the Game Rec Room crew and Discord server.
+* Shoutout to all the people who made profile pictures for me: [judoanimates](https://www.youtube.com/@judoanimates), [Sage/sparkzicat](https://scratch.mit.edu/users/SteichFam), [Piper_Mccloud](https://scratch.mit.edu/users/TotallyPiperMccloud), and [:1238-Bit](https://youtube.com/watch?v=Snu9tGxuPho).
   * Here are those profile pictures: <br>
 <img src="https://github.com/TheComputerCrasher/TheComputerCrasher.github.io/blob/main/files/pfp.png?raw=true" alt="a drawing of me made by judoanimates" width="200">
 <img src="https://github.com/TheComputerCrasher/TheComputerCrasher.github.io/blob/main/files/Sage-PFP.png?raw=true" alt="a drawing of me made by sparkzicat" width=200>
