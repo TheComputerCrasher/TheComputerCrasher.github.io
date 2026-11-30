@@ -11,27 +11,35 @@ Nutshell.setOptions({
 # Welcome!
 This is a website I made just to mess around with random internet stuff. Want me to add something to the site? Just ask!
 
-# Things
+# My Stuff
 
-## Super Paper Mario utilities
-* [SPM custom songs tutorial](https://thecomputercrasher.github.io/spm-custom-songs)
-* [SPM custom text tutorial](https://thecomputercrasher.github.io/spm-custom-text)
-* [SPM text editor app](https://github.com/Luma48/Flint) - Flint by [Luma48](https://github.com/Luma48)
-* [TTYD modding tool](https://github.com/Jemaroo/MagicalMap) (which can kinda-sorta be used for SPM text editing) - Magical Map by [Jemaroo](https://github.com/Jemaroo)
-* [SPM text editor site](https://thecomputercrasher.github.io/spm-text-editor) - Web version by me, not as good as the apps since it was just made for fun and was vibe-coded
+## Other places I'm at
+[Carrd page with my links](https://thecomputercrasher.carrd.co)
 
-## Web design project: Grizzco business site
-* [thecomputercrasher.github.io/grizzco](https://thecomputercrasher.github.io/grizzco/index.html)
+(You probably got here *from* that page, but just in case you didn't.)
+
+## Web design project
+A business website for the fictional Grizzco Industries from Splatoon. Made for the final exam of my web design class. [thecomputercrasher.github.io/grizzco](https://thecomputercrasher.github.io/grizzco/index.html)
 
 ## Emoji Simulator
 A fun "virtual life simulator" made by Nicky Case, with a few additions of my own. Try making your own simulations! [thecomputercrasher.github.io/emoji-sim](https://thecomputercrasher.github.io/emoji-sim-advanced)
 
-## Explaining what happened in Kinger's console in TADC: Episode 8
+## Super Paper Mario utilities
+* [SPM custom songs tutorial](https://thecomputercrasher.github.io/spm-custom-songs)
+* [SPM custom text tutorial](https://thecomputercrasher.github.io/spm-custom-text)
+* [SPM text editing preview](https://thecomputercrasher.github.io/spm-text-editor) - Not very good at all since it was just made for fun and was vibe-coded. (Check out [Flint](https://github.com/Luma48/Flint) by [Luma48](https://github.com/Luma48) for an actually good version!)
+
+## Super Paper Mario the Musical website
+An unofficial website for Super Paper Mario the Musical by Game Rec Room. None of the musical was made by me, just the website.
+
+[spm-the-musical.github.io](https://spm-the-musical.github.io)
+
+## Explanation of what happened in Kinger's console in TADC: Episode 8
 Spoiler-free for episode 9, with optional episode 9 additions at the very end. [thecomputercrasher.github.io/kinger-computer-explained](https://thecomputercrasher.github.io/kinger-computer-explained)
 
 # Shoutouts
-* Shoutout to my brother [:judoanimates](https://youtu.be/E6M1RSF_BKo).
-* Shoutout to my online friends who used to be on [:Scratch](https://en.m.wikipedia.org/wiki/Scratch_(programming_language)) before they left for various reasons. 
+* Shoutout to my brother [:judoanimates](https://youtu.be/E6M1RSF_BKo). He makes cool art, check him out!
+* Shoutout to all my online friends who used to be on [:Scratch](https://en.m.wikipedia.org/wiki/Scratch_(programming_language)) before they left for various reasons. a
 * Shoutout to all the people who made profile pictures for me: [judoanimates](https://www.youtube.com/@judoanimates), [Sage/sparkzicat](https://scratch.mit.edu/users/SteichFam), Piper_Mccloud, and [1238-Bit](https://youtube.com/@1238bit).
   * Here are those profile pictures: <br>
 <img src="https://github.com/TheComputerCrasher/TheComputerCrasher.github.io/blob/main/files/pfp.png?raw=true" alt="a drawing of me made by judoanimates" width="200">
@@ -43,7 +51,8 @@ Spoiler-free for episode 9, with optional episode 9 additions at the very end. [
 
 # Credits
 * This site is built and hosted using [:GitHub Pages](https://pages.github.com).
-* This site also uses a lot of [:Nicky Case](https://ncase.me)'s stuff because they've made some awesome nonsense.
+* This site also uses some of [:Nicky Case](https://ncase.me)'s stuff because they've made some awesome nonsense.
+* I probably forgot some people...
 
 # Give me an internet point if you so choose
 <a href='http://internetometer.com/give/51118'><img src='http://internetometer.com/image/51118.png'/></a>
