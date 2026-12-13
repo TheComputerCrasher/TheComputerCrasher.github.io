@@ -5,16 +5,21 @@ For this tutorial, you will need to install and set up [Dolphin Emulator](https:
 
 \*FOR WII NERDS: Yes, you *can* use original hardware and Wiimm's ISO Tools directly, but it's much simpler to just do everything through Dolphin, so I will be using it in this tutorial.
 
-## Once you have everything set up, you need to extract the ROM's files. In Dolphin Emulator, right-click on Super Paper Mario and select "Properties".
-In the Properties menu, scroll over to the "Filesystem" section. You may have to click the arrow buttons at the top of the menu to find it.
-Right-click on "Disc", click "Extract Entire Disc...", and choose a folder to save the files in. Then inside that folder, navigate to DATA/files/msg/\[the language folder of your choice]/\[the text file of your choice]. 
+## First, extract your ROM's files.
+In Dolphin Emulator, right-click on Super Paper Mario and select "Properties". In the Properties menu, go to the "Filesystem" section. 
+Right-click on "Data Partition", click "Extract Files", and choose a folder to save the files in. 
 
-## To be able to test your changes in-game, you need to let Dolphin know that you want to use this editable copy of the game.
-In Dolphin, click the "Config" button at the top of the screen and go to the "Paths" tab.
+## Optionally, set up Dolphin to use that extracted ROM.
+To be able to test your changes in-game, you need to let Dolphin know that you want to use this editable copy of the game. In Dolphin, click the "Config" button at the top of the screen and go to the "Paths" tab.
 
-Click "Add" in the bottom right, and navigate to DATA/sys in your ROM's folder. A new Super Paper Mario should appear in your Dolphin games list. (To check which is which, right-click one, choose "Properties", and look at the file name. You want the one with the name "main.dol".)
+Click "Add" in the bottom right, and navigate to DATA/sys in your ROM's folder. A new Super Paper Mario should appear in your Dolphin games list. To check which is which, right-click one, choose "Properties", and look at the file name. You want the one with the name "main.dol".
 
-## You can now experiment with Super Paper Mario's text in the text file of your choice!
+## Finally, find the files you want to look at.
+Inside the folder you extracted, go to DATA/files/msg. There you should see one or multiple language folders with 10 text files inside each. global.txt controls text that can happen anywhere, machi.txt controls text in Flipside and Flipside, and stg1.txt through stg8.txt control the text in Worlds 1 through 8. 
+
+## You can now experiment with Super Paper Mario's text files!
 Be careful not to delete the null characters in the files (usually represented by an empty box or the word "NULL"), because removing any of them causes all the in-game text from that file to not work correctly. If you don't see the null characters, you may need a different text editor.
 
-To quickly experiment with Super Paper Mario's formatting, you can use my [SPM text editor website](https://thecomputercrasher.github.io/spm-text-editor), the [Flint](https://github.com/Luma48/Flint) tool I mentioned earlier, or just test the changes in-game each time you make changes by launching the "main.dol" version of the game. Note that the changes will only load when you close and reopen the game.
+The [TTYD Modding Documentation](https://docs.google.com/document/d/1y6c46fNJ6jesd9as-yB2K4eGmk-WATaGxFX6Os4NweM/view?tab=t.0#heading=h.78d1degdws4s) has a section on text formatting, although not everything there works in SPM.
+
+To use Super Paper Mario's formatting, you can use the [Flint](https://github.com/Luma48/Flint) tool I mentioned earlier, or just test the changes in-game each time you make changes by launching the "main.dol" version of the game. Note that the changes will only load when you close and reopen the game.
