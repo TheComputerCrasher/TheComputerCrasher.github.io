@@ -12,7 +12,7 @@ Right-click on "Data Partition", click "Extract Files", and choose a folder to s
 ## Next, set up Dolphin to use that extracted ROM.
 To be able to test your changes in-game, you need to let Dolphin know that you want to use this editable copy of the game.** In Dolphin, click the "Config" button at the top of the screen and go to the "Paths" tab.
 
-Click "Add" in the bottom right, and select the extracted folder. A new Super Paper Mario should appear in your Dolphin games list. To check which is which, right-click one, choose "Properties", and look at the file name. You want the one with the name "main.dol".
+Click "Search Subfolders for Game Files", then click "Add" in the bottom right and select the extracted folder. A new Super Paper Mario should appear in your Dolphin games list. To check which is which, right-click one, choose "Properties", and look at the file name. You want the one with the name "main.dol".
 
 **Again, yes there are other ways to make it work (e.g. repacking with WIT), this is just the simplest method for the sake of the tutorial.
 
