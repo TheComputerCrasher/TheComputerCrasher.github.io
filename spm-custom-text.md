@@ -17,7 +17,7 @@ Maka sure "Search Subfolders" is enabled, then click "Add" in the bottom right a
 **Again, yes there are other ways to make it work (e.g. repacking with WIT), this is just the simplest method for the sake of the tutorial.
 
 ## Finally, find the files you want to look at.
-Inside the folder you extracted, go to files/msg. There you should see one or multiple language folders with 10 text files inside each. global.txt controls text that can happen anywhere, machi.txt controls text in Flipside and Flipside, and stg1.txt through stg8.txt control the text in Worlds 1 through 8. 
+Inside the folder you extracted, go to DATA/files/msg. There you should see one or multiple language folders with 10 text files inside each. global.txt controls text that can happen anywhere, machi.txt controls text in Flipside and Flipside, and stg1.txt through stg8.txt control the text in Worlds 1 through 8. 
 
 ## You can now experiment with Super Paper Mario's text files!
 Be careful not to delete the null characters in the files (usually represented by an empty box or the word "NULL"), because removing any of them causes all the in-game text from that file to not work correctly. If you don't see the null characters, you may need a different text editor.
